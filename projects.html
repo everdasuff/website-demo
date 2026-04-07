@@ -1,0 +1,68 @@
+<!-- projects.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Projects - My Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="dark-mode">
+    <div class="container">
+        <!-- Vertical Navigation -->
+        <nav class="navbar">
+            <div class="profile">
+                <a href="mailto:emily.zhang277@gmail.com"><img src="images/Name2.png" alt="Profile Picture" class="profile-pic"></a>
+            </div>
+            <ul class="nav-links" >
+                <li><a href="index.html">Home</a></li>
+                <li><a href="char.html">Char/Prop</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="animation.html">Animation</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+
+            <div class="links">
+                <a href="https://www.instagram.com/everdasuff/"><img src="images/Instwhite.png" alt="inst" ></a>
+                <a href="mailto:emily.zhang277@gmail.com"><img src="images/Mailwhite.png" alt="mail" ></a>
+            </div>
+    
+        </nav>
+
+        <!-- Main Content -->
+
+        <div class="content" >
+            <section id="projects">
+                <div class="project-card">
+                    <img src="images/Lineup.png" alt="house" class="expandable" onclick="expandImage(this)"/>
+                  </div>
+                  <br>
+                  <div class="project-card">
+                    <img src="images/PITCHDECK(1).png" alt="project4" class="expandable" onclick="expandImage(this)"/>
+                  </div>
+                  <br>
+                  <div class="project-card">
+                    <img src="images/PITCHDECK2.png" alt="project4" class="expandable" onclick="expandImage(this)"/>
+                  </div>
+                  <br>
+                  <div class="project-card">
+                    <img src="images/PITCHDECK.png" alt="project4" class="expandable" onclick="expandImage(this)"/>
+                  </div>
+                  <br>
+
+                  <p class="footer">email: <a href="mailto:emily.zhang277@gmail.com">emily.zhang277@gmail.com</a></p>
+            </section>
+        </div>
+
+        <div id="imageModal" class="modal">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <img id="expandedImage" src="" alt="Expanded Image">
+        </div>
+    
+        <script src="scripts.js"></script>
+        
+    </div>
+    
+</body>
+</html>
